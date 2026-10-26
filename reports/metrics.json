@@ -1,0 +1,100 @@
+{
+  "project_version": "2.0.0",
+  "generated_at": "2026-10-26T18:44:47+00:00",
+  "fast_mode": false,
+  "environment": {
+    "python": "3.10.10",
+    "sklearn": "1.7.2"
+  },
+  "data": {
+    "train_rows": 65865,
+    "val_rows": 16467,
+    "test_rows": 175341,
+    "n_features": 62
+  },
+  "unsw_validation": {
+    "n_samples": 16467,
+    "accuracy": 0.9769842715734499,
+    "precision": 0.9857973607694028,
+    "recall": 0.9722069041579354,
+    "f1": 0.978954966960964,
+    "roc_auc": 0.9972776462908259,
+    "pr_auc": 0.9979047023871163
+  },
+  "unsw_test": {
+    "Majority class": {
+      "n_samples": 175341,
+      "accuracy": 0.6806223302022916,
+      "precision": 0.6806223302022916,
+      "recall": 1.0,
+      "f1": 0.8099646398490576,
+      "roc_auc": 0.5,
+      "pr_auc": 0.6806223302022916,
+      "train_seconds": 0.04
+    },
+    "Logistic Regression": {
+      "n_samples": 175341,
+      "accuracy": 0.8859821718822181,
+      "precision": 0.9881103282925056,
+      "recall": 0.8426190496141309,
+      "f1": 0.9095834652435439,
+      "roc_auc": 0.9814627590266547,
+      "pr_auc": 0.9905259906501316,
+      "train_seconds": 1.0
+    },
+    "Random Forest only": {
+      "n_samples": 175341,
+      "accuracy": 0.905082097170656,
+      "precision": 0.9883683329529027,
+      "recall": 0.8707904240789,
+      "f1": 0.9258614161302537,
+      "roc_auc": 0.9864416958846618,
+      "pr_auc": 0.9935521071053468,
+      "train_seconds": 3.3
+    },
+    "Hybrid (KMeans+IF+RF)": {
+      "n_samples": 175341,
+      "accuracy": 0.904945221026457,
+      "precision": 0.9885515797487628,
+      "recall": 0.8704217326819785,
+      "f1": 0.9257333315509689,
+      "roc_auc": 0.9863226121546061,
+      "pr_auc": 0.9934912214794278,
+      "f1_95ci": [
+        0.9246673402571004,
+        0.9268991036740931
+      ],
+      "threshold": 0.49116809138117645,
+      "train_seconds": 6.07
+    }
+  },
+  "cicids2017_zero_shot": {
+    "n_samples": 584991,
+    "accuracy": 0.44761543339983006,
+    "precision": 0.3605391142384106,
+    "recall": 0.8631681083424513,
+    "f1": 0.508627978127452,
+    "roc_auc": 0.4177584028904,
+    "pr_auc": 0.2685992243353433,
+    "bridged_features": [
+      "dbytes",
+      "dinpkt",
+      "djit",
+      "dload",
+      "dmean",
+      "dpkts",
+      "dur",
+      "proto",
+      "rate",
+      "sbytes",
+      "service",
+      "sinpkt",
+      "sjit",
+      "sload",
+      "smean",
+      "spkts",
+      "state"
+    ]
+  },
+  "total_seconds": 34.4
+}
